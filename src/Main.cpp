@@ -85,7 +85,6 @@ int main() {
 int main() {
 	std::vector < Object*> v = {};
 	
-
 	//Position, Velo, Acceleration, Colour1, Colour2, Colour3, Colour4, Mass, Radius, Sides
 	Ball Ball1(vec2d::CalculateMagnitude(0, 0, 0), vec2d::CalculateMagnitude(15, 7.5, 0), { {0,0},{0,0} }, 0.2f, 0.3f, 0.8f, 0.1f, 100, 0.7, 100);
 	Ball Ball2(vec2d::CalculateMagnitude(1000, 0, 0), vec2d::CalculateMagnitude(15, 7.5, 0), { {0,0},{0,0} }, 0.2f, 0.3f, 0.8f, 0.1f, 100, 0.7, 100);

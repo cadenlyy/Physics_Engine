@@ -152,6 +152,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="EPA.cpp" />
     <ClCompile Include="src\Objects\Multi.cpp" />
     <ClCompile Include="src\Objects\Objects.cpp" />
     <ClCompile Include="Dependencies\glm\detail\glm.cpp" />
@@ -173,6 +174,7 @@
     <ClCompile Include="src\Physics\Support.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="EPA.h" />
     <ClInclude Include="src\Objects\Multi.h" />
     <ClInclude Include="src\Objects\Objects.h" />
     <ClInclude Include="Dependencies\GLEW\include\GL\eglew.h" />
