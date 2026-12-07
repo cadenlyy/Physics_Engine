@@ -18,7 +18,7 @@
 #include "Index_buffer.h"
 #include "Vertex_array.h"
 #include "Physics/Vec2d.h"
-#include "Objects.h"
+#include "Objects/Objects.h"
 
 extern int app(Object* Object1) {
     GLFWwindow* window;

@@ -3,7 +3,7 @@
 
 class Multi {
 private:
-    bool touching();
+    
 
 public:
     //constructors
@@ -12,5 +12,7 @@ public:
     Multi(const std::vector<Object*> data);
 
     std::vector <Object*> Objs;
+
+    bool touching();
 };
 

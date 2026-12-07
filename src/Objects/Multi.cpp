@@ -14,8 +14,6 @@ Multi::Multi(const std::vector <Object*> data) {
 	}
 }
 bool Multi::touching() {
-	if (GJK(Objs[1], Objs[1])) {
-		std::cout << "touching";
-	}
-	else std::cout << "not touching";
+	if (GJK(Objs[1], Objs[1])) return true;
+	return false;
 }

@@ -83,13 +83,16 @@ int main() {
 }*/
 
 int main() {
-	std::vector < Object*> v = { new Ball(vec2d::CalculateMagnitude(10, 10, 0), vec2d::CalculateMagnitude(15, 7.5, 0), { {0,0},{0,0} }, 0.2f, 0.3f, 0.8f, 0.1f, 100, 0.7, 100), new Ball(vec2d::CalculateMagnitude(10, 10, 0), vec2d::CalculateMagnitude(15, 7.5, 0), { {0,0},{0,0} }, 0.2f, 0.3f, 0.8f, 0.1f, 100, 0.7, 100) };
-	Multi multi1(v);
+	std::vector < Object*> v = {};
+	
 
 	//Position, Velo, Acceleration, Colour1, Colour2, Colour3, Colour4, Mass, Radius, Sides
 	Ball Ball1(vec2d::CalculateMagnitude(0, 0, 0), vec2d::CalculateMagnitude(15, 7.5, 0), { {0,0},{0,0} }, 0.2f, 0.3f, 0.8f, 0.1f, 100, 0.7, 100);
-	Ball Ball2(vec2d::CalculateMagnitude(0, 0, 0), vec2d::CalculateMagnitude(15, 7.5, 0), { {0,0},{0,0} }, 0.2f, 0.3f, 0.8f, 0.1f, 100, 0.7, 100);
-	if (GJK(&Ball1, &Ball2)) {
+	Ball Ball2(vec2d::CalculateMagnitude(1000, 0, 0), vec2d::CalculateMagnitude(15, 7.5, 0), { {0,0},{0,0} }, 0.2f, 0.3f, 0.8f, 0.1f, 100, 0.7, 100);
+	v.push_back(&Ball1);
+	v.push_back(&Ball2);
+	Multi multi1(v);
+	if (multi1.touching()) {
 		std::cout << "touching";
 	}
 	else std::cout << "not touching";

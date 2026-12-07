@@ -1,3 +1,5 @@
+C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Objects\Multi.cpp;C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\Physics_Engine\x64\Debug\Multi.obj
+C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Objects\Objects.cpp;C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\Physics_Engine\x64\Debug\Objects.obj
 C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\Dependencies\glm\detail\glm.cpp;C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\Physics_Engine\x64\Debug\glm.obj
 C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Physics\Normal.cpp;C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\Physics_Engine\x64\Debug\Normal.obj
 C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Application\Application.cpp;C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\Physics_Engine\x64\Debug\Application.obj
@@ -8,7 +10,7 @@ C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Application\Verte
 C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Application\Vertex_array.cpp;C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\Physics_Engine\x64\Debug\Vertex_array.obj
 C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Application\Vertex_buffer.cpp;C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\Physics_Engine\x64\Debug\Vertex_buffer.obj
 C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Main.cpp;C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\Physics_Engine\x64\Debug\Main.obj
-C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Objects.cpp;C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\Physics_Engine\x64\Debug\Objects.obj
+C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Objects\Object.cpp;C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\Physics_Engine\x64\Debug\Object.obj
 C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Physics\Force.cpp;C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\Physics_Engine\x64\Debug\Force.obj
 C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Physics\Minkowski_Difference.cpp;C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\Physics_Engine\x64\Debug\Minkowski_Difference.obj
 C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Physics\Physics_Engine.cpp;C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\Physics_Engine\x64\Debug\Physics_Engine.obj

@@ -5,6 +5,7 @@
 
 #include "Vec2d.h"
 #include "Objects/Objects.h"
+#include "Objects/Multi.h"
 
 extern void test(Ball& Ball1, double s, std::string);
 extern void ball_terminal_velocity(Ball& ball1, double s, std::string);
