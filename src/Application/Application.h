@@ -1,7 +1,7 @@
 #pragma once
 
 #include "Physics/Vec2d.h"
-#include "Objects.h"
+#include "Objects/Objects.h"
 
 //window properties
 struct Window {

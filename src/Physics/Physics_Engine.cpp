@@ -4,7 +4,8 @@
 
 #include "Physics_Engine.h"
 #include "constants.h"
-#include "Objects.h"
+#include "Objects/Objects.h"
+#include "Objects/Multi.h"
 #include "Force.h"
 #include "ODES.cpp"
 #include "GJK.h"

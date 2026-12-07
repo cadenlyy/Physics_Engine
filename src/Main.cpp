@@ -8,13 +8,14 @@
 #include "Application/Application.h"
 #include "Physics/Physics_Engine.h"
 #include "Physics/Vec2d.h"
-#include "Objects.h"
+#include "Objects/Objects.h"
 #include "Physics/GJK.h"
 #include "Physics/Minkowski_Difference.h"
 #include "Physics/Support.h"
 #include "Physics/Normal.h"
 #include "s_vector.h"
 #include "Matrix2.h"
+#include "Objects/Multi.h"
 
 template <class T>
 extern void Call_Engine(T& object, double ts, void(*f)(T&, double, std::string), std::string ODES) {

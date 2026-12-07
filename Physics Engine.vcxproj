@@ -152,6 +152,8 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="src\Objects\Multi.cpp" />
+    <ClCompile Include="src\Objects\Objects.cpp" />
     <ClCompile Include="Dependencies\glm\detail\glm.cpp" />
     <ClCompile Include="src\Physics\Normal.cpp" />
     <ClCompile Include="src\Application\Application.cpp" />
@@ -162,7 +164,7 @@
     <ClCompile Include="src\Application\Vertex_array.cpp" />
     <ClCompile Include="src\Application\Vertex_buffer.cpp" />
     <ClCompile Include="src\Main.cpp" />
-    <ClCompile Include="src\Objects.cpp" />
+    <ClCompile Include="src\Objects\Object.cpp" />
     <ClCompile Include="src\Physics\Force.cpp" />
     <ClCompile Include="src\Physics\Minkowski_Difference.cpp" />
     <ClCompile Include="src\Physics\Physics_Engine.cpp" />
@@ -171,6 +173,8 @@
     <ClCompile Include="src\Physics\Support.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="src\Objects\Multi.h" />
+    <ClInclude Include="src\Objects\Objects.h" />
     <ClInclude Include="Dependencies\GLEW\include\GL\eglew.h" />
     <ClInclude Include="Dependencies\GLEW\include\GL\glew.h" />
     <ClInclude Include="Dependencies\GLEW\include\GL\glxew.h" />
@@ -471,7 +475,7 @@
     <ClInclude Include="src\Application\Vertex_buffer.h" />
     <ClInclude Include="src\Physics\constants.h" />
     <ClInclude Include="src\Physics\Force.h" />
-    <ClInclude Include="src\Objects.h" />
+    <ClInclude Include="src\Objects\Object.h" />
     <ClInclude Include="src\Physics\GJK.h" />
     <ClInclude Include="src\Physics\Minkowski_Difference.h" />
     <ClInclude Include="src\Physics\Physics_Engine.h" />

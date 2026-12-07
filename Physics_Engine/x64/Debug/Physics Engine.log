@@ -1,113 +1,66 @@
-﻿  Application.cpp
-C:\Users\caden\Documents\code\Real\Physics_Engine\Dependencies\glText.h(301,22): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+﻿  Multi.cpp
+  Objects.cpp
+C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Objects\Objects.cpp(93,75): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Objects\Objects.cpp(104,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Objects\Objects.cpp(161,86): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Objects\Objects.cpp(161,78): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Objects\Objects.cpp(168,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  Application.cpp
+C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\Dependencies\glText.h(301,22): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
   (compiling source file 'src/Application/Application.cpp')
   
 C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\shared\minwindef.h(130,9): warning C4005: 'APIENTRY': macro redefinition
   (compiling source file 'src/Application/Application.cpp')
-      C:\Users\caden\Documents\code\Real\Physics_Engine\Dependencies\GLFW\include\GLFW\glfw3.h(123,11):
+      C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\Dependencies\GLFW\include\GLFW\glfw3.h(123,11):
       see previous definition of 'APIENTRY'
   
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(40,21): warning C4244: '=': conversion from 'const int' to 'float', possible loss of data
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(41,22): warning C4244: '=': conversion from 'const int' to 'float', possible loss of data
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(44,45): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(44,34): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(74,31): warning C4244: 'argument': conversion from 'int' to '_Ty', possible loss of data
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(74,31): warning C4244:         with
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(74,31): warning C4244:         [
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(74,31): warning C4244:             _Ty=float
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(74,31): warning C4244:         ]
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(75,31): warning C4244: 'argument': conversion from 'int' to '_Ty', possible loss of data
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(75,31): warning C4244:         with
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(75,31): warning C4244:         [
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(75,31): warning C4244:             _Ty=float
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(75,31): warning C4244:         ]
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(82,53): warning C4244: 'argument': conversion from 'int' to '_Ty', possible loss of data
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(82,53): warning C4244:         with
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(82,53): warning C4244:         [
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(82,53): warning C4244:             _Ty=float
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(82,53): warning C4244:         ]
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(83,61): warning C4244: 'argument': conversion from 'int' to '_Ty', possible loss of data
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(83,61): warning C4244:         with
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(83,61): warning C4244:         [
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(83,61): warning C4244:             _Ty=float
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(83,61): warning C4244:         ]
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(96,63): warning C4267: 'argument': conversion from 'size_t' to 'unsigned int', possible loss of data
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(102,63): warning C4267: 'argument': conversion from 'size_t' to 'unsigned int', possible loss of data
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(120,34): warning C4244: 'argument': conversion from 'const _Ty1' to '_Ty', possible loss of data
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(120,34): warning C4244:         with
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(120,34): warning C4244:         [
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(120,34): warning C4244:             _Ty1=double
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(120,34): warning C4244:         ]
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(120,34): warning C4244:         and
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(120,34): warning C4244:         [
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(120,34): warning C4244:             _Ty=float
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(120,34): warning C4244:         ]
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(121,34): warning C4244: 'argument': conversion from 'const _Ty2' to '_Ty', possible loss of data
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(121,34): warning C4244:         with
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(121,34): warning C4244:         [
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(121,34): warning C4244:             _Ty2=double
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(121,34): warning C4244:         ]
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(121,34): warning C4244:         and
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(121,34): warning C4244:         [
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(121,34): warning C4244:             _Ty=float
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(121,34): warning C4244:         ]
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(133,47): warning C4267: 'argument': conversion from 'size_t' to 'unsigned int', possible loss of data
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(153,35): warning C4244: 'argument': conversion from 'float' to 'GLsizei', possible loss of data
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(153,24): warning C4244: 'argument': conversion from 'float' to 'GLsizei', possible loss of data
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(180,38): warning C4244: 'argument': conversion from 'const _Ty1' to '_Ty', possible loss of data
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(180,38): warning C4244:         with
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(180,38): warning C4244:         [
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(180,38): warning C4244:             _Ty1=double
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(180,38): warning C4244:         ]
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(180,38): warning C4244:         and
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(180,38): warning C4244:         [
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(180,38): warning C4244:             _Ty=float
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(180,38): warning C4244:         ]
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(181,38): warning C4244: 'argument': conversion from 'const _Ty2' to '_Ty', possible loss of data
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(181,38): warning C4244:         with
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(181,38): warning C4244:         [
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(181,38): warning C4244:             _Ty2=double
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(181,38): warning C4244:         ]
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(181,38): warning C4244:         and
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(181,38): warning C4244:         [
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(181,38): warning C4244:             _Ty=float
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(181,38): warning C4244:         ]
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(185,63): warning C4267: 'argument': conversion from 'size_t' to 'unsigned int', possible loss of data
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(193,13): warning C4267: 'argument': conversion from 'size_t' to 'GLsizei', possible loss of data
+C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Application\Application.cpp(21,10): error C1083: Cannot open include file: 'Objects.h': No such file or directory
   Main.cpp
-  Objects.cpp
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Objects.cpp(119,75): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Objects.cpp(130,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Objects.cpp(187,86): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Objects.cpp(187,78): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Objects.cpp(194,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Physics\Physics_Engine.h(15,13): error C2182: 'constraint': this use of 'void' is not valid
+  (compiling source file 'src/Main.cpp')
+  
+C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Physics\Physics_Engine.h(15,24): error C2065: 'Multi': undeclared identifier
+  (compiling source file 'src/Main.cpp')
+  
+C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Physics\Physics_Engine.h(15,31): error C2065: 'MultiObjs': undeclared identifier
+  (compiling source file 'src/Main.cpp')
+  
+C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Physics\Physics_Engine.h(15,42): error C2062: type 'double' unexpected
+  (compiling source file 'src/Main.cpp')
+  
+C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Physics\Minkowski_Difference.h(3,10): error C1083: Cannot open include file: 'Objects.h': No such file or directory
+  (compiling source file 'src/Main.cpp')
+  
+  Object.cpp
   Force.cpp
-  GJK.cpp
+C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Physics\Force.h(5,10): error C1083: Cannot open include file: 'Objects.h': No such file or directory
+  (compiling source file 'src/Physics/Force.cpp')
+  
   Minkowski_Difference.cpp
+C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Physics\Minkowski_Difference.h(3,10): error C1083: Cannot open include file: 'Objects.h': No such file or directory
+  (compiling source file 'src/Physics/Minkowski_Difference.cpp')
+  
   Physics_Engine.cpp
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Physics\Physics_Engine.cpp(77,70): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Physics\Physics_Engine.cpp(100,89): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Physics\Physics_Engine.cpp(100,71): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Physics\ODES.cpp(12,54): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
-  (compiling source file 'src/Physics/Physics_Engine.cpp')
-      C:\Users\caden\Documents\code\Real\Physics_Engine\src\Physics\ODES.cpp(12,54):
-      the template instantiation context (the oldest one first) is
-          C:\Users\caden\Documents\code\Real\Physics_Engine\src\Physics\Physics_Engine.cpp(19,61):
-          see reference to function template instantiation 'double RK4<Ball>(std::vector<double,std::allocator<double>>,double,T,double (__cdecl *)(double,std::vector<double,std::allocator<double>>,T),int,int)' being compiled
-          with
-          [
-              T=Ball
-          ]
-  
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Physics\ODES.cpp(16,54): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Physics\Physics_Engine.h(15,13): error C2182: 'constraint': this use of 'void' is not valid
   (compiling source file 'src/Physics/Physics_Engine.cpp')
   
-C:\Users\caden\Documents\code\Real\Physics_Engine\src\Physics\ODES.cpp(20,50): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Physics\Physics_Engine.h(15,24): error C2065: 'Multi': undeclared identifier
   (compiling source file 'src/Physics/Physics_Engine.cpp')
+  
+C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Physics\Physics_Engine.h(15,31): error C2065: 'MultiObjs': undeclared identifier
+  (compiling source file 'src/Physics/Physics_Engine.cpp')
+  
+C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Physics\Physics_Engine.h(15,42): error C2062: type 'double' unexpected
+  (compiling source file 'src/Physics/Physics_Engine.cpp')
+  
+C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Physics\Force.h(5,10): error C1083: Cannot open include file: 'Objects.h': No such file or directory
+  (compiling source file 'src/Physics/Physics_Engine.cpp')
+  
+  GJK.cpp
+C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Physics\Minkowski_Difference.h(3,10): error C1083: Cannot open include file: 'Objects.h': No such file or directory
+  (compiling source file 'src/Physics/GJK.cpp')
   
   Support.cpp
+C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Physics\Support.cpp(6,10): error C1083: Cannot open include file: 'Objects.h': No such file or directory
   Generating Code...
-glew32s.lib(glew.obj) : warning LNK4099: PDB '' was not found with 'glew32s.lib(glew.obj)' or at ''; linking object as if no debug info
-LINK : warning LNK4098: defaultlib 'MSVCRT' conflicts with use of other libs; use /NODEFAULTLIB:library
-LINK : warning LNK4098: defaultlib 'LIBCMT' conflicts with use of other libs; use /NODEFAULTLIB:library
-  Physics Engine.vcxproj -> C:\Users\caden\Documents\code\Real\Physics_Engine\x64\Debug\Physics_Engine.exe
+C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Objects\Multi.cpp(21,1): error C4716: 'Multi::touching': must return a value
