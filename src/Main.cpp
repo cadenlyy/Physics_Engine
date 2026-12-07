@@ -96,6 +96,10 @@ int main() {
 		std::cout << "touching";
 	}
 	else std::cout << "not touching";
+	if (GJK(&Ball1, &Ball2)) {
+		std::cout << "touching";
+	}
+	else std::cout << "not touching";
 	//constraint(multi1, 1, "a");
 }
 
