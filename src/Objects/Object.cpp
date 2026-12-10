@@ -6,9 +6,9 @@
 //Constructor
 Object::Object() {
 	type = "nill";
-	Position.Magnitude = { {0,0},{0,0} };
-	Velocity.Magnitude = { {0,0},{0,0} };
-	Acceleration.Magnitude = { {0,0},{0,0} };
+	Position.Vec2dData = { {0,0},{0,0} };
+	Velocity.Vec2dData = { {0,0},{0,0} };
+	Acceleration.Vec2dData = { {0,0},{0,0} };
 	Color[0] = 0;
 	Color[1] = 0;
 	Color[2] = 0;

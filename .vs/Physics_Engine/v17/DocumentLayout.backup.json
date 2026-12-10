@@ -11,12 +11,20 @@
       "RelativeMoniker": "D:0:0:{EA26D602-66DE-4860-8B11-A87D332DA7DA}|Physics Engine.vcxproj|solutionrelative:src\\Physics\\EPA.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EA26D602-66DE-4860-8B11-A87D332DA7DA}|Physics Engine.vcxproj|C:\\Users\\caden\\OneDrive\\Documents\\code\\Real\\Physics_Engine\\src\\Physics\\GJK.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{EA26D602-66DE-4860-8B11-A87D332DA7DA}|Physics Engine.vcxproj|solutionrelative:src\\Physics\\GJK.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{EA26D602-66DE-4860-8B11-A87D332DA7DA}|Physics Engine.vcxproj|C:\\Users\\caden\\OneDrive\\Documents\\code\\Real\\Physics_Engine\\src\\Physics\\Normal.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{EA26D602-66DE-4860-8B11-A87D332DA7DA}|Physics Engine.vcxproj|solutionrelative:src\\Physics\\Normal.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA26D602-66DE-4860-8B11-A87D332DA7DA}|Physics Engine.vcxproj|C:\\Users\\caden\\OneDrive\\Documents\\code\\Real\\Physics_Engine\\src\\Physics\\Normal.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{EA26D602-66DE-4860-8B11-A87D332DA7DA}|Physics Engine.vcxproj|solutionrelative:src\\Physics\\Normal.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EA26D602-66DE-4860-8B11-A87D332DA7DA}|Physics Engine.vcxproj|C:\\Users\\caden\\OneDrive\\Documents\\code\\Real\\Physics_Engine\\src\\Physics\\GJK.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{EA26D602-66DE-4860-8B11-A87D332DA7DA}|Physics Engine.vcxproj|solutionrelative:src\\Physics\\GJK.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA26D602-66DE-4860-8B11-A87D332DA7DA}|Physics Engine.vcxproj|C:\\Users\\caden\\OneDrive\\Documents\\code\\Real\\Physics_Engine\\src\\Physics\\GJK.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{EA26D602-66DE-4860-8B11-A87D332DA7DA}|Physics Engine.vcxproj|solutionrelative:src\\Physics\\GJK.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\include\\vector||{3B902123-F8A7-4915-9F01-361F908088D0}|"
@@ -49,11 +57,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "Main.cpp",
               "DocumentMoniker": "C:\\Users\\caden\\OneDrive\\Documents\\code\\Real\\Physics_Engine\\src\\Main.cpp",
               "RelativeDocumentMoniker": "src\\Main.cpp",
@@ -66,20 +74,59 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Normal.h",
+              "DocumentMoniker": "C:\\Users\\caden\\OneDrive\\Documents\\code\\Real\\Physics_Engine\\src\\Physics\\Normal.h",
+              "RelativeDocumentMoniker": "src\\Physics\\Normal.h",
+              "ToolTip": "C:\\Users\\caden\\OneDrive\\Documents\\code\\Real\\Physics_Engine\\src\\Physics\\Normal.h",
+              "RelativeToolTip": "src\\Physics\\Normal.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-10T13:02:27.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Normal.cpp",
+              "DocumentMoniker": "C:\\Users\\caden\\OneDrive\\Documents\\code\\Real\\Physics_Engine\\src\\Physics\\Normal.cpp",
+              "RelativeDocumentMoniker": "src\\Physics\\Normal.cpp",
+              "ToolTip": "C:\\Users\\caden\\OneDrive\\Documents\\code\\Real\\Physics_Engine\\src\\Physics\\Normal.cpp",
+              "RelativeToolTip": "src\\Physics\\Normal.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-10T13:02:09.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EPA.h",
+              "DocumentMoniker": "C:\\Users\\caden\\OneDrive\\Documents\\code\\Real\\Physics_Engine\\src\\Physics\\EPA.h",
+              "RelativeDocumentMoniker": "src\\Physics\\EPA.h",
+              "ToolTip": "C:\\Users\\caden\\OneDrive\\Documents\\code\\Real\\Physics_Engine\\src\\Physics\\EPA.h",
+              "RelativeToolTip": "src\\Physics\\EPA.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-07T15:51:12.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
               "Title": "EPA.cpp",
               "DocumentMoniker": "C:\\Users\\caden\\OneDrive\\Documents\\code\\Real\\Physics_Engine\\src\\Physics\\EPA.cpp",
               "RelativeDocumentMoniker": "src\\Physics\\EPA.cpp",
               "ToolTip": "C:\\Users\\caden\\OneDrive\\Documents\\code\\Real\\Physics_Engine\\src\\Physics\\EPA.cpp",
               "RelativeToolTip": "src\\Physics\\EPA.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-10T12:38:27.919Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "GJK.cpp",
               "DocumentMoniker": "C:\\Users\\caden\\OneDrive\\Documents\\code\\Real\\Physics_Engine\\src\\Physics\\GJK.cpp",
               "RelativeDocumentMoniker": "src\\Physics\\GJK.cpp",
@@ -92,20 +139,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "GJK.h",
               "DocumentMoniker": "C:\\Users\\caden\\OneDrive\\Documents\\code\\Real\\Physics_Engine\\src\\Physics\\GJK.h",
               "RelativeDocumentMoniker": "src\\Physics\\GJK.h",
               "ToolTip": "C:\\Users\\caden\\OneDrive\\Documents\\code\\Real\\Physics_Engine\\src\\Physics\\GJK.h",
               "RelativeToolTip": "src\\Physics\\GJK.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABEAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-12-10T12:37:26.711Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "Support.cpp",
               "DocumentMoniker": "C:\\Users\\caden\\OneDrive\\Documents\\code\\Real\\Physics_Engine\\src\\Physics\\Support.cpp",
               "RelativeDocumentMoniker": "src\\Physics\\Support.cpp",
@@ -113,25 +160,11 @@
               "RelativeToolTip": "src\\Physics\\Support.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-10T12:31:43.83Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T12:31:43.83Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "EPA.h",
-              "DocumentMoniker": "C:\\Users\\caden\\OneDrive\\Documents\\code\\Real\\Physics_Engine\\src\\Physics\\EPA.h",
-              "RelativeDocumentMoniker": "src\\Physics\\EPA.h",
-              "ToolTip": "C:\\Users\\caden\\OneDrive\\Documents\\code\\Real\\Physics_Engine\\src\\Physics\\EPA.h",
-              "RelativeToolTip": "src\\Physics\\EPA.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-12-07T15:51:12.145Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "vector",
               "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\include\\vector",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\include\\vector",
@@ -139,12 +172,11 @@
               "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\include\\vector",
               "ViewState": "AgIAAGwHAAAAAAAAAAAawHoHAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-12-07T15:49:09.606Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-07T15:49:09.606Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 10,
               "Title": "Object.h",
               "DocumentMoniker": "C:\\Users\\caden\\OneDrive\\Documents\\code\\Real\\Physics_Engine\\src\\Objects\\Object.h",
               "RelativeDocumentMoniker": "src\\Objects\\Object.h",
@@ -156,7 +188,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
               "Title": "Multi.cpp",
               "DocumentMoniker": "C:\\Users\\caden\\OneDrive\\Documents\\code\\Real\\Physics_Engine\\src\\Objects\\Multi.cpp",
               "RelativeDocumentMoniker": "src\\Objects\\Multi.cpp",
@@ -168,7 +200,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 11,
               "Title": "Multi.h",
               "DocumentMoniker": "C:\\Users\\caden\\OneDrive\\Documents\\code\\Real\\Physics_Engine\\src\\Objects\\Multi.h",
               "RelativeDocumentMoniker": "src\\Objects\\Multi.h",

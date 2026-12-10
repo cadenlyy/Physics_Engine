@@ -46,33 +46,33 @@ namespace glm
 			return qua<T, Q>(1,0,0,0);
 
 		//To deal with non-unit quaternions
-		T Magnitude = sqrt(x.x * x.x + x.y * x.y + x.z * x.z + x.w *x.w);
+		T Vec2dData = sqrt(x.x * x.x + x.y * x.y + x.z * x.z + x.w *x.w);
 
 		T Angle;
-		if(abs(x.w / Magnitude) > cos_one_over_two<T>())
+		if(abs(x.w / Vec2dData) > cos_one_over_two<T>())
 		{
 			//Scalar component is close to 1; using it to recover angle would lose precision
 			//Instead, we use the non-scalar components since sin() is accurate around 0
 
 			//Prevent a division by 0 error later on
-			T VectorMagnitude = x.x * x.x + x.y * x.y + x.z * x.z;
-			if (glm::abs(VectorMagnitude - static_cast<T>(0)) < glm::epsilon<T>()) {
+			T VectorVec2dData = x.x * x.x + x.y * x.y + x.z * x.z;
+			if (glm::abs(VectorVec2dData - static_cast<T>(0)) < glm::epsilon<T>()) {
 				//Equivalent to raising a real number to a power
 				return qua<T, Q>(pow(x.w, y), 0, 0, 0);
 			}
 
-			Angle = asin(sqrt(VectorMagnitude) / Magnitude);
+			Angle = asin(sqrt(VectorVec2dData) / Vec2dData);
 		}
 		else
 		{
 			//Scalar component is small, shouldn't cause loss of precision
-			Angle = acos(x.w / Magnitude);
+			Angle = acos(x.w / Vec2dData);
 		}
 
 		T NewAngle = Angle * y;
 		T Div = sin(NewAngle) / sin(Angle);
-		T Mag = pow(Magnitude, y - static_cast<T>(1));
-		return qua<T, Q>(cos(NewAngle) * Magnitude * Mag, x.x * Div * Mag, x.y * Div * Mag, x.z * Div * Mag);
+		T Mag = pow(Vec2dData, y - static_cast<T>(1));
+		return qua<T, Q>(cos(NewAngle) * Vec2dData * Mag, x.x * Div * Mag, x.y * Div * Mag, x.z * Div * Mag);
 	}
 
 	template<typename T, qualifier Q>

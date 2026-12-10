@@ -8,8 +8,8 @@ typedef std::pair<pd,pd> ppd; //first pair is cartesian coordinates {x,y}, secon
 
 class vec2d{
 public:
-    ppd Magnitude;
-    static ppd CalculateMagnitude(double x, double y, bool c);
+    ppd Vec2dData;
+    static ppd CalculateVector(double x, double y, bool c); //returns vector
     static ppd Add(ppd x, ppd y);
     static ppd Sub(ppd x, ppd y);
     static ppd Multi(ppd x, ppd y);
@@ -18,4 +18,5 @@ public:
     static double AngleAdd(double x, double y);
     static double Dot(ppd x, ppd y);
     static ppd Cross(ppd x, ppd y);
+    static ppd Normlaise(ppd x);
 };

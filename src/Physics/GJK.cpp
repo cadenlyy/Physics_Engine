@@ -7,11 +7,11 @@
 #include"Normal.h"
 
 bool GJK(Object* Obj1, Object* Obj2, Object* Output){//outputs a simplex only if true, else outputs empty object
-	ppd Ang = vec2d::CalculateMagnitude(1, 0, 1);
+	ppd Ang = vec2d::CalculateVector(1, 0, 1);
 	ppd VertexPos1, VertexPos2, VertexPos3;
 
 	VertexPos1 = Minkowski_Difference(Ang, Obj1, Obj2);
-	Ang = vec2d::CalculateMagnitude(VertexPos1.second.first, VertexPos1.second.second+PI, 1);
+	Ang = vec2d::CalculateVector(VertexPos1.second.first, VertexPos1.second.second+PI, 1);
 	VertexPos2 = Minkowski_Difference(Ang, Obj1, Obj2);
 	if (!Pass_Origin(VertexPos1, VertexPos2)) {
 		return false;

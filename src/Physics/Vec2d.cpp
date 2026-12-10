@@ -3,7 +3,7 @@
 #include "Vec2d.h"
 #include "constants.h"
 
-ppd vec2d::CalculateMagnitude(double x, double y, bool c){
+ppd vec2d::CalculateVector(double x, double y, bool c){
     if (c == false) { // defining using cartesian coords
         if (x == 0 and y == 0) {
             return { {x,y},{sqrt(pow(abs(x),2) + pow(abs(y),2)),0} };
@@ -38,24 +38,24 @@ ppd vec2d::CalculateMagnitude(double x, double y, bool c){
 }
 
 ppd vec2d::Add(ppd x, ppd y) {
-    return CalculateMagnitude(x.first.first + y.first.first, x.first.second + y.first.second, 0);
+    return CalculateVector(x.first.first + y.first.first, x.first.second + y.first.second, 0);
 }
 
 ppd vec2d::Sub(ppd x, ppd y)
 {
-    return CalculateMagnitude(x.first.first - y.first.first, x.first.second - y.first.second, 0);
+    return CalculateVector(x.first.first - y.first.first, x.first.second - y.first.second, 0);
 }
 
 ppd vec2d::Multi(ppd x, ppd y) {
-    return CalculateMagnitude(x.first.first * y.first.first, x.first.second * y.first.second, 0);
+    return CalculateVector(x.first.first * y.first.first, x.first.second * y.first.second, 0);
 }
 
 ppd vec2d::Divide(ppd x, ppd y) {
-    return CalculateMagnitude(x.first.first / y.first.first, x.first.second / y.first.second, 0);
+    return CalculateVector(x.first.first / y.first.first, x.first.second / y.first.second, 0);
 }
 
 ppd vec2d::Sum(std::vector <ppd> v) {
-    ppd ans = CalculateMagnitude(0, 0, 0);
+    ppd ans = CalculateVector(0, 0, 0);
     for (const auto& i : v) {
         ans = vec2d::Add(ans, i);
     }
@@ -71,4 +71,10 @@ double vec2d::AngleAdd(double x, double y) {
 
 double vec2d::Dot(ppd x, ppd y){
     return x.first.first*y.first.first+x.first.second*y.first.second;
+}
+
+ppd vec2d::Normlaise(ppd x){
+    double magnitude = sqrt(pow(x.first.first, 2) + pow(x.first.second, 2));
+    ppd output = { {x.first.first / magnitude,x.first.second / magnitude},{1,x.second.second} };
+    return output;
 }

@@ -4,9 +4,9 @@
 //Default constructor
 Ball::Ball() {
 	Ball::type = "Ball";
-	Ball::Position.Magnitude = { {0,0},{0,0} };
-	Ball::Velocity.Magnitude = { {0,0},{0,0} };
-	Ball::Acceleration.Magnitude = { {0,0},{0,0} };
+	Ball::Position.Vec2dData = { {0,0},{0,0} };
+	Ball::Velocity.Vec2dData = { {0,0},{0,0} };
+	Ball::Acceleration.Vec2dData = { {0,0},{0,0} };
 	Ball::Mass = 0;
 	Ball::Radius = 0;
 	Ball::Sides = 0;
@@ -19,9 +19,9 @@ Ball::Ball() {
 //Contructor
 Ball::Ball(ppd Pos, ppd Velo, ppd Acc, float Color1, float Color2, float Color3, float Color4, double Mass, double Radius, int Sides) {
 	Ball::type = "Ball";
-	Ball::Position.Magnitude = Pos;
-	Ball::Velocity.Magnitude = Velo;
-	Ball::Acceleration.Magnitude = Acc;
+	Ball::Position.Vec2dData = Pos;
+	Ball::Velocity.Vec2dData = Velo;
+	Ball::Acceleration.Vec2dData = Acc;
 	Ball::Mass = Mass;
 	Ball::Radius = Radius;
 	Ball::Sides = Sides;
@@ -34,9 +34,9 @@ Ball::Ball(ppd Pos, ppd Velo, ppd Acc, float Color1, float Color2, float Color3,
 //Copy constructor
 Ball::Ball(const Ball& inputBall) {
 	type = inputBall.type;
-	Position.Magnitude = inputBall.Position.Magnitude;
-	Velocity.Magnitude = inputBall.Velocity.Magnitude;
-	Acceleration.Magnitude = inputBall.Acceleration.Magnitude;
+	Position.Vec2dData = inputBall.Position.Vec2dData;
+	Velocity.Vec2dData = inputBall.Velocity.Vec2dData;
+	Acceleration.Vec2dData = inputBall.Acceleration.Vec2dData;
 	Mass = inputBall.Mass;
 	Radius = inputBall.Radius;
 	Sides = inputBall.Sides;
@@ -49,11 +49,11 @@ Ball::Ball(const Ball& inputBall) {
 std::vector<ppd> Ball::VertexOfBall(double radius, int Sides) {
 	double Radius = radius * 100;
 	std::vector <ppd> pos;
-	pos.push_back(vec2d::CalculateMagnitude(Position.Magnitude.first.first * 100, Position.Magnitude.first.second * 100, 0));
+	pos.push_back(vec2d::CalculateVector(Position.Vec2dData.first.first * 100, Position.Vec2dData.first.second * 100, 0));
 	double BaseAng = 2 * PI / Sides;
 	double ang = 0;
 	for (int i = 0; i < Sides; i++) {
-		pos.push_back(vec2d::CalculateMagnitude(Position.Magnitude.first.first * 100 + Radius * sin(ang), Position.Magnitude.first.second * 100 + Radius * cos(ang), 0));
+		pos.push_back(vec2d::CalculateVector(Position.Vec2dData.first.first * 100 + Radius * sin(ang), Position.Vec2dData.first.second * 100 + Radius * cos(ang), 0));
 		ang -= BaseAng;
 	}
 	return pos;
@@ -78,10 +78,10 @@ std::vector<unsigned int> Ball::IndexOfBall(int Count) {
 //Simple pendulum
 //Constructor
 Simple_pendulum::Simple_pendulum(ppd AnchorPos, ppd Velo, ppd Acc, float Color1, float Color2, float Color3, float Color4, double Length, double Angv, double Ang, double Radius, int Sides) {
-	Simple_pendulum::AnchorPos.Magnitude = AnchorPos;
-	Simple_pendulum::Position.Magnitude = vec2d::CalculateMagnitude(Simple_pendulum::AnchorPos.Magnitude.first.first + Length * sin(Ang), Simple_pendulum::AnchorPos.Magnitude.first.second - Length * cos(Ang), 0);
-	Simple_pendulum::Velocity.Magnitude = Velo;
-	Simple_pendulum::Acceleration.Magnitude = Acc;
+	Simple_pendulum::AnchorPos.Vec2dData = AnchorPos;
+	Simple_pendulum::Position.Vec2dData = vec2d::CalculateVector(Simple_pendulum::AnchorPos.Vec2dData.first.first + Length * sin(Ang), Simple_pendulum::AnchorPos.Vec2dData.first.second - Length * cos(Ang), 0);
+	Simple_pendulum::Velocity.Vec2dData = Velo;
+	Simple_pendulum::Acceleration.Vec2dData = Acc;
 	Simple_pendulum::Length = Length;
 	Simple_pendulum::Angv = Angv;
 	Simple_pendulum::Ang = Ang;
@@ -97,14 +97,14 @@ Simple_pendulum::Simple_pendulum(ppd AnchorPos, ppd Velo, ppd Acc, float Color1,
 std::vector<ppd> Simple_pendulum::VertexOfSimplePendulum(float radius, int Sides) {
 	float Radius = radius * 100;
 	std::vector <ppd> pos;
-	pos.push_back(vec2d::CalculateMagnitude(AnchorPos.Magnitude.first.first * 100 + 1.0f * cos(PI / 2 + Ang), AnchorPos.Magnitude.first.second * 100 + 1.0f * sin(PI / 2 + Ang), 0));
-	pos.push_back(vec2d::CalculateMagnitude(AnchorPos.Magnitude.first.first * 100 + 1.0f * sin(PI / 2 - Ang), AnchorPos.Magnitude.first.second * 100 + 1.0f * cos(PI / 2 - Ang), 0));
-	pos.push_back(vec2d::CalculateMagnitude(Position.Magnitude.first.first * 100 - 1.0f * sin(PI / 2 - Ang), Position.Magnitude.first.second * 100 - 1.0f * cos(PI / 2 - Ang), 0));
-	pos.push_back(vec2d::CalculateMagnitude(Position.Magnitude.first.first * 100 - 1.0f * cos(PI / 2 + Ang), Position.Magnitude.first.second * 100 - 1.0f * sin(PI / 2 + Ang), 0));
+	pos.push_back(vec2d::CalculateVector(AnchorPos.Vec2dData.first.first * 100 + 1.0f * cos(PI / 2 + Ang), AnchorPos.Vec2dData.first.second * 100 + 1.0f * sin(PI / 2 + Ang), 0));
+	pos.push_back(vec2d::CalculateVector(AnchorPos.Vec2dData.first.first * 100 + 1.0f * sin(PI / 2 - Ang), AnchorPos.Vec2dData.first.second * 100 + 1.0f * cos(PI / 2 - Ang), 0));
+	pos.push_back(vec2d::CalculateVector(Position.Vec2dData.first.first * 100 - 1.0f * sin(PI / 2 - Ang), Position.Vec2dData.first.second * 100 - 1.0f * cos(PI / 2 - Ang), 0));
+	pos.push_back(vec2d::CalculateVector(Position.Vec2dData.first.first * 100 - 1.0f * cos(PI / 2 + Ang), Position.Vec2dData.first.second * 100 - 1.0f * sin(PI / 2 + Ang), 0));
 	float BaseAng = 2 * PI / Sides;
 	float ang = 0;
 	for (int i = 0; i < Sides; i++) {
-		pos.push_back(vec2d::CalculateMagnitude(Position.Magnitude.first.first * 100 + Radius * sin(ang), Position.Magnitude.first.second * 100 + Radius * cos(ang), 0));
+		pos.push_back(vec2d::CalculateVector(Position.Vec2dData.first.first * 100 + Radius * sin(ang), Position.Vec2dData.first.second * 100 + Radius * cos(ang), 0));
 
 		ang -= BaseAng;
 	}
@@ -131,13 +131,13 @@ std::vector<unsigned int> Simple_pendulum::IndexOfSimplePendulum(int Count) {
 //Complex pendulum
 //constructor
 Complex_pendulum::Complex_pendulum(ppd AnchorPos, ppd Velo, ppd Acc, float Color1, float Color2, float Color3, float Color4, double Mass, double Length, double Anga, double Angv, double Ang, double Radius, ppd Velo2, ppd Acc2, double Mass2, double Length2, double Anga2, double Angv2, double Ang2, double Radius2, int Sides) {
-	Complex_pendulum::AnchorPos.Magnitude = AnchorPos;
+	Complex_pendulum::AnchorPos.Vec2dData = AnchorPos;
 	float color[4] = { Color1, Color2, Color3, Color4 };
 	for (int i = 0; i < 4; i++) Complex_pendulum::Color[i] = color[i];
 
-	Complex_pendulum::Position.Magnitude = vec2d::CalculateMagnitude(Complex_pendulum::AnchorPos.Magnitude.first.first + Length * sin(Ang), Complex_pendulum::AnchorPos.Magnitude.first.second - Length * cos(Ang), 0);
-	Complex_pendulum::Velocity.Magnitude = Velo;
-	Complex_pendulum::Acceleration.Magnitude = Acc;
+	Complex_pendulum::Position.Vec2dData = vec2d::CalculateVector(Complex_pendulum::AnchorPos.Vec2dData.first.first + Length * sin(Ang), Complex_pendulum::AnchorPos.Vec2dData.first.second - Length * cos(Ang), 0);
+	Complex_pendulum::Velocity.Vec2dData = Velo;
+	Complex_pendulum::Acceleration.Vec2dData = Acc;
 	Complex_pendulum::Mass = Mass;
 	Complex_pendulum::Length = Length;
 	Complex_pendulum::Anga = Anga;
@@ -145,9 +145,9 @@ Complex_pendulum::Complex_pendulum(ppd AnchorPos, ppd Velo, ppd Acc, float Color
 	Complex_pendulum::Ang = Ang;
 	Complex_pendulum::Radius = Radius;
 
-	Complex_pendulum::Position2.Magnitude = vec2d::CalculateMagnitude(Complex_pendulum::Position.Magnitude.first.first + Length2 * sin(Ang2), Complex_pendulum::Position.Magnitude.first.second - Length2 * cos(Ang2), 0);
-	Complex_pendulum::Velocity2.Magnitude = Velo2;
-	Complex_pendulum::Acceleration2.Magnitude = Acc2;
+	Complex_pendulum::Position2.Vec2dData = vec2d::CalculateVector(Complex_pendulum::Position.Vec2dData.first.first + Length2 * sin(Ang2), Complex_pendulum::Position.Vec2dData.first.second - Length2 * cos(Ang2), 0);
+	Complex_pendulum::Velocity2.Vec2dData = Velo2;
+	Complex_pendulum::Acceleration2.Vec2dData = Acc2;
 	Complex_pendulum::Mass2 = Mass2;
 	Complex_pendulum::Length2 = Length2;
 	Complex_pendulum::Anga2 = Anga2;
@@ -168,25 +168,25 @@ std::vector<ppd> Complex_pendulum::VertexOfComplexPendulum(float radius, float r
 	float BaseAng = 2 * PI / Sides;
 	std::vector <ppd> pos;
 
-	pos.push_back(vec2d::CalculateMagnitude(AnchorPos.Magnitude.first.first * 100 + 2.0f * cos(PI / 2 + Ang), AnchorPos.Magnitude.first.second * 100 + 2.0f * sin(PI / 2 + Ang), 0));
-	pos.push_back(vec2d::CalculateMagnitude(AnchorPos.Magnitude.first.first * 100 + 2.0f * sin(PI / 2 - Ang), AnchorPos.Magnitude.first.second * 100 + 2.0f * cos(PI / 2 - Ang), 0));
-	pos.push_back(vec2d::CalculateMagnitude(Position.Magnitude.first.first * 100 - 2.0f * sin(PI / 2 - Ang), Position.Magnitude.first.second * 100 - 2.0f * cos(PI / 2 - Ang), 0));
-	pos.push_back(vec2d::CalculateMagnitude(Position.Magnitude.first.first * 100 - 2.0f * cos(PI / 2 + Ang), Position.Magnitude.first.second * 100 - 2.0f * sin(PI / 2 + Ang), 0));
+	pos.push_back(vec2d::CalculateVector(AnchorPos.Vec2dData.first.first * 100 + 2.0f * cos(PI / 2 + Ang), AnchorPos.Vec2dData.first.second * 100 + 2.0f * sin(PI / 2 + Ang), 0));
+	pos.push_back(vec2d::CalculateVector(AnchorPos.Vec2dData.first.first * 100 + 2.0f * sin(PI / 2 - Ang), AnchorPos.Vec2dData.first.second * 100 + 2.0f * cos(PI / 2 - Ang), 0));
+	pos.push_back(vec2d::CalculateVector(Position.Vec2dData.first.first * 100 - 2.0f * sin(PI / 2 - Ang), Position.Vec2dData.first.second * 100 - 2.0f * cos(PI / 2 - Ang), 0));
+	pos.push_back(vec2d::CalculateVector(Position.Vec2dData.first.first * 100 - 2.0f * cos(PI / 2 + Ang), Position.Vec2dData.first.second * 100 - 2.0f * sin(PI / 2 + Ang), 0));
 
 	float ang = 0;
 	for (int i = 0; i < Sides; i++) {
-		pos.push_back(vec2d::CalculateMagnitude(Position.Magnitude.first.first * 100 + Radius * sin(ang), Position.Magnitude.first.second * 100 + Radius * cos(ang), 0));
+		pos.push_back(vec2d::CalculateVector(Position.Vec2dData.first.first * 100 + Radius * sin(ang), Position.Vec2dData.first.second * 100 + Radius * cos(ang), 0));
 		ang -= BaseAng;
 	}
 
-	pos.push_back(vec2d::CalculateMagnitude(Position.Magnitude.first.first * 100 + 2.0f * cos(PI / 2 + Ang), Position.Magnitude.first.second * 100 + 2.0f * sin(PI / 2 + Ang), 0));
-	pos.push_back(vec2d::CalculateMagnitude(Position.Magnitude.first.first * 100 + 2.0f * sin(PI / 2 - Ang), Position.Magnitude.first.second * 100 + 2.0f * cos(PI / 2 - Ang), 0));
-	pos.push_back(vec2d::CalculateMagnitude(Position2.Magnitude.first.first * 100 - 2.0f * sin(PI / 2 - Ang), Position2.Magnitude.first.second * 100 - 2.0f * cos(PI / 2 - Ang), 0));
-	pos.push_back(vec2d::CalculateMagnitude(Position2.Magnitude.first.first * 100 - 2.0f * cos(PI / 2 + Ang), Position2.Magnitude.first.second * 100 - 2.0f * sin(PI / 2 + Ang), 0));
+	pos.push_back(vec2d::CalculateVector(Position.Vec2dData.first.first * 100 + 2.0f * cos(PI / 2 + Ang), Position.Vec2dData.first.second * 100 + 2.0f * sin(PI / 2 + Ang), 0));
+	pos.push_back(vec2d::CalculateVector(Position.Vec2dData.first.first * 100 + 2.0f * sin(PI / 2 - Ang), Position.Vec2dData.first.second * 100 + 2.0f * cos(PI / 2 - Ang), 0));
+	pos.push_back(vec2d::CalculateVector(Position2.Vec2dData.first.first * 100 - 2.0f * sin(PI / 2 - Ang), Position2.Vec2dData.first.second * 100 - 2.0f * cos(PI / 2 - Ang), 0));
+	pos.push_back(vec2d::CalculateVector(Position2.Vec2dData.first.first * 100 - 2.0f * cos(PI / 2 + Ang), Position2.Vec2dData.first.second * 100 - 2.0f * sin(PI / 2 + Ang), 0));
 
 	ang = 0;
 	for (int i = 0; i < Sides; i++) {
-		pos.push_back(vec2d::CalculateMagnitude(Position2.Magnitude.first.first * 100 + Radius2 * sin(ang), Position2.Magnitude.first.second * 100 + Radius2 * cos(ang), 0));
+		pos.push_back(vec2d::CalculateVector(Position2.Vec2dData.first.first * 100 + Radius2 * sin(ang), Position2.Vec2dData.first.second * 100 + Radius2 * cos(ang), 0));
 		ang -= BaseAng;
 	}
 

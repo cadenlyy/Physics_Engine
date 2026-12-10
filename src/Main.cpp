@@ -61,11 +61,11 @@ extern void Call_Engine(T& object, double ts, void(*f)(T&, double, std::string),
 /*
 int main() {
 	//Position, Velo, Acceleration, Colour1, Colour2, Colour3, Colour4, Mass, Radius, Sides
-	Ball Ball1(vec2d::CalculateMagnitude(10, 10, 0), vec2d::CalculateMagnitude(15, 7.5, 0), { {0,0},{0,0} }, 0.2f, 0.3f, 0.8f, 0.1f, 100, 0.7, 100);
+	Ball Ball1(vec2d::CalculateVector(10, 10, 0), vec2d::CalculateVector(15, 7.5, 0), { {0,0},{0,0} }, 0.2f, 0.3f, 0.8f, 0.1f, 100, 0.7, 100);
 	//Anchorpos, Velo, Acc, Colour1, Colour2, Colour3, Colour4, Length, Angv, Ang, Radius, Sides
-	Simple_pendulum Pendulum1(vec2d::CalculateMagnitude(18, 21, 0), vec2d::CalculateMagnitude(0, 0, 0), { {0,0},{0,0} }, 0.2f, 0.3f, 0.8f, 0.1f, 10, 0, PI / 5, 0.7, 30);
+	Simple_pendulum Pendulum1(vec2d::CalculateVector(18, 21, 0), vec2d::CalculateVector(0, 0, 0), { {0,0},{0,0} }, 0.2f, 0.3f, 0.8f, 0.1f, 10, 0, PI / 5, 0.7, 30);
 	//                         Anchorpos,                            Velo,                               Acc,                                Colour1, Colour2, Colour3, Colour4, Mass, Length, Anga, Angv, Ang, Radius, Velo2,                              Acc2,bMass2, Length2, Anga2, Angv2, Ang2, Radius2, Sides
-	Complex_pendulum Pendulum2(vec2d::CalculateMagnitude(9, 6, 0), vec2d::CalculateMagnitude(0, 0, 0), vec2d::CalculateMagnitude(0, 0, 0), 0.2f, 0.3f, 0.8f, 0.1f, 10, 2.5, 0, 0.0, PI, 0.3, vec2d::CalculateMagnitude(0, 0, 0), vec2d::CalculateMagnitude(0, 0, 0), 0.7, 1.5, 0, 0, PI / 2, 0.3, 100);
+	Complex_pendulum Pendulum2(vec2d::CalculateVector(9, 6, 0), vec2d::CalculateVector(0, 0, 0), vec2d::CalculateVector(0, 0, 0), 0.2f, 0.3f, 0.8f, 0.1f, 10, 2.5, 0, 0.0, PI, 0.3, vec2d::CalculateVector(0, 0, 0), vec2d::CalculateVector(0, 0, 0), 0.7, 1.5, 0, 0, PI / 2, 0.3, 100);
 	
 	
 
@@ -86,8 +86,8 @@ int main() {
 	std::vector < Object*> v = {};
 	
 	//Position, Velo, Acceleration, Colour1, Colour2, Colour3, Colour4, Mass, Radius, Sides
-	Ball Ball1(vec2d::CalculateMagnitude(0, 0, 0), vec2d::CalculateMagnitude(15, 7.5, 0), { {0,0},{0,0} }, 0.2f, 0.3f, 0.8f, 0.1f, 100, 0.7, 100);
-	Ball Ball2(vec2d::CalculateMagnitude(1000, 0, 0), vec2d::CalculateMagnitude(15, 7.5, 0), { {0,0},{0,0} }, 0.2f, 0.3f, 0.8f, 0.1f, 100, 0.7, 100);
+	Ball Ball1(vec2d::CalculateVector(0, 0, 0), vec2d::CalculateVector(15, 7.5, 0), { {0,0},{0,0} }, 0.2f, 0.3f, 0.8f, 0.1f, 100, 0.7, 100);
+	Ball Ball2(vec2d::CalculateVector(1000, 0, 0), vec2d::CalculateVector(15, 7.5, 0), { {0,0},{0,0} }, 0.2f, 0.3f, 0.8f, 0.1f, 100, 0.7, 100);
 	v.push_back(&Ball1);
 	v.push_back(&Ball2);
 	Multi multi1(v);
