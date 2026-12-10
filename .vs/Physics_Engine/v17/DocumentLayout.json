@@ -51,8 +51,7 @@
               "ViewState": "AgIAAF0AAAAAAAAAAAAAAHUAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-01-07T02:45:28.066Z",
-              "IsPinned": true,
-              "EditorCaption": ""
+              "IsPinned": true
             },
             {
               "$type": "Document",
@@ -64,8 +63,7 @@
               "RelativeToolTip": "src\\Objects\\Object.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-12-10T18:40:07.896Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T18:40:07.896Z"
             },
             {
               "$type": "Document",
@@ -77,8 +75,7 @@
               "RelativeToolTip": "src\\Objects\\Object.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-10T18:40:03.349Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T18:40:03.349Z"
             },
             {
               "$type": "Document",
@@ -90,8 +87,7 @@
               "RelativeToolTip": "src\\s_vector.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-12-10T18:30:35.713Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T18:30:35.713Z"
             },
             {
               "$type": "Document",
@@ -103,8 +99,7 @@
               "RelativeToolTip": "src\\Physics\\EPA.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-12-07T15:51:12.145Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-07T15:51:12.145Z"
             },
             {
               "$type": "Document",
@@ -114,7 +109,7 @@
               "RelativeDocumentMoniker": "src\\Physics\\EPA.cpp",
               "ToolTip": "C:\\Users\\caden\\OneDrive\\Documents\\code\\Real\\Physics_Engine\\src\\Physics\\EPA.cpp",
               "RelativeToolTip": "src\\Physics\\EPA.cpp",
-              "ViewState": "AgIAABsAAAAAAAAAAAAAACMAAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACMAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-10T12:38:27.919Z",
               "EditorCaption": ""
@@ -129,8 +124,7 @@
               "RelativeToolTip": "src\\Physics\\GJK.cpp",
               "ViewState": "AgIAAAYAAAAAAAAAAAD4vwgAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-10T12:37:33.862Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T12:37:33.862Z"
             }
           ]
         }
