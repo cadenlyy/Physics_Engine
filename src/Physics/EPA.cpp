@@ -1,10 +1,11 @@
 #include "EPA.h"
 
 #include <iostream>
+#include<algorithm>
 
 ppd EPA(Object* Obj1, Object* Obj2, Object& simplex){
 	std::pair<ppd,ppd> edge = ClosestEdge(&simplex); //finding closest edge
-	std::cout << NormalToOrigin(edge.first, edge.second).first.first << ' ' << NormalToOrigin(edge.first, edge.second).first.second << '\n';
+	std::cout << "edge" << edge.first.first.first << ' ' << edge.first.first.second << ' ' << edge.second.first.first << ' ' << edge.second.first.second << '\n';
 	ppd normal = vec2d::Normalise(NormalFromOrigin(edge.first, edge.second)); //finding normal to edge pointing away from origin
 	ppd vertex = Minkowski_Difference(normal, Obj1, Obj2); //finding furtherst vertex from edge
 	//calucalte distance
@@ -16,22 +17,27 @@ ppd EPA(Object* Obj1, Object* Obj2, Object& simplex){
 	std::cout <<"distance" << Distance << ' ' << vec2d::Dot(normal, edge.first) << '\n';
 	if (abs(Distance-vec2d::Dot(normal, edge.first) < T)){
 		//calculate and return penertration vector
-		//std::cout << 'f';
+		std::cout << 'f';
 		ppd penetrationVector = vec2d::CalculateVector(Distance, normal.second.second, 1);
 		return penetrationVector;
 	}
-	//adding new vertex
-	simplex.VertexPos.s_push_back(vertex);
-	//EPA(Obj1, Obj2, simplex); //recursion
+	//else return ppd();
+	//adding new vertex in correct position
+	auto index = std::find(simplex.VertexPos.s_get().begin(), simplex.VertexPos.s_get().end(), edge.first);
+	if (std::find(simplex.VertexPos.s_get().begin(), simplex.VertexPos.s_get().end(), edge.second) > index and (index != simplex.VertexPos.s_get().begin() and std::find(simplex.VertexPos.s_get().begin(), simplex.VertexPos.s_get().end(), edge.second) != simplex.VertexPos.s_get().end()) ){
+		index = std::find(simplex.VertexPos.s_get().begin(), simplex.VertexPos.s_get().end(), edge.second);
+	}
+	//simplex.VertexPos.s_insert(index,vertex);
+	EPA(Obj1, Obj2, simplex); //recursion
 }
 
 std::pair<ppd, ppd> ClosestEdge(Object* Obj){
-	ppd VertexPos1 = Obj->VertexPos.s_get()[0];
-	ppd VertexPos2 = Obj->VertexPos.s_get()[1];
+	ppd VertexPos1 = Obj->VertexPos.s_get()[Obj->NoVertexPos-1];
+	ppd VertexPos2 = Obj->VertexPos.s_get()[0];
 	ppd normal = vec2d::Normalise(NormalToOrigin(VertexPos1, VertexPos2));
 	double minDistance = vec2d::Dot(normal, VertexPos1);
 	std::pair < ppd, ppd> output = { VertexPos1,VertexPos2 };
-	for (int i = 1; i < Obj->NoVertexPos-1; i++) {
+	for (int i = 0; i < Obj->NoVertexPos-1; i++) {
 		//finding first 2 vertext
 		VertexPos1 = Obj->VertexPos.s_get()[i];
 		VertexPos2 = Obj->VertexPos.s_get()[i+1];

@@ -1,5 +1,5 @@
 #include<vector>
-#include <iostream>
+//#include <iostream>
 
 #include "Vec2d.h"
 #include "constants.h"

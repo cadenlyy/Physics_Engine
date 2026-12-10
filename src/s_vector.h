@@ -13,6 +13,7 @@ public:
 	s_vector(s_vector& cv);
 	void s_push_back(T a);
 	void s_pop_back();
+	void s_insert(typename std::vector<T>::const_iterator i, T a);
 	T s_front();
 	T s_back();
 	std::vector<T> s_get();
@@ -40,6 +41,12 @@ template<typename T>
 inline void s_vector<T>::s_pop_back() {
 	std::lock_guard<std::mutex> lock(mt);
 	v.pop_back();
+}
+
+template<typename T>
+inline void s_vector<T>::s_insert(typename std::vector<T>::const_iterator i, T a){
+	std::lock_guard<std::mutex> lock(mt);
+	v.insert(i, a);
 }
 
 template<typename T>
