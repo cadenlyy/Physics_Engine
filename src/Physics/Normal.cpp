@@ -14,15 +14,13 @@ ppd ClosestToOrigin(ppd VertexPos1, ppd VertexPos2) {
 	return vec2d::CalculateVector(-N.first.first, -N.first.second, 0);
 }
 ppd NormalToOrigin(ppd VertexPos1, ppd VertexPos2) {
-	ppd V2o = vec2d::CalculateVector(-VertexPos2.first.first, -VertexPos2.first.second, 0);
-	ppd N = Normal(VertexPos1, VertexPos2);
-	if (vec2d::Dot(N, V2o) > 0) return N;
-	return vec2d::CalculateVector(-N.first.first, -N.first.second, 0);
+	ppd v = vec2d::CalculateVector(vec2d::Sub(VertexPos1, VertexPos2).first.first, -vec2d::Sub(VertexPos1, VertexPos2).first.second,0);
+	if (vec2d::Dot(v, VertexPos1) < 0) return v;
+	return vec2d::CalculateVector(-v.first.first, -v.first.second, 0);
 }
 
 ppd NormalFromOrigin(ppd VertexPos1, ppd VertexPos2){
-	ppd V2o = vec2d::CalculateVector(-VertexPos2.first.first, -VertexPos2.first.second, 0);
-	ppd N = Normal(VertexPos1, VertexPos2);
-	if (vec2d::Dot(N, V2o) < 0) return N;
-	return vec2d::CalculateVector(-N.first.first, -N.first.second, 0);
+	ppd v = vec2d::CalculateVector(vec2d::Sub(VertexPos1, VertexPos2).first.first, -vec2d::Sub(VertexPos1, VertexPos2).first.second, 0);
+	if (vec2d::Dot(v, VertexPos1) > 0) return v;
+	return vec2d::CalculateVector(-v.first.first, -v.first.second, 0);
 }

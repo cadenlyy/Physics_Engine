@@ -1,17 +1,2 @@
-﻿  EPA.cpp
-C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\s_vector.h(81,15): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
-  (compiling source file 'src/Physics/EPA.cpp')
-      C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\s_vector.h(81,15):
-      the template instantiation context (the oldest one first) is
-          C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Objects\Object.h(19,20):
-          see reference to class template instantiation 's_vector<ppd>' being compiled
-          C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\s_vector.h(80,1):
-          while compiling class template member function 'int s_vector<ppd>::s_size(void)'
-              C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Physics\EPA.cpp(36,17):
-              see the first reference to 's_vector<ppd>::s_size' in 'ClosestEdge'
-  
-C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\src\Physics\EPA.cpp(32,1): warning C4715: 'EPA': not all control paths return a value
-glew32s.lib(glew.obj) : warning LNK4099: PDB '' was not found with 'glew32s.lib(glew.obj)' or at ''; linking object as if no debug info
-LINK : warning LNK4098: defaultlib 'MSVCRT' conflicts with use of other libs; use /NODEFAULTLIB:library
-LINK : warning LNK4098: defaultlib 'LIBCMT' conflicts with use of other libs; use /NODEFAULTLIB:library
+﻿  Normal.cpp
   Physics Engine.vcxproj -> C:\Users\caden\OneDrive\Documents\code\Real\Physics_Engine\x64\Debug\Physics_Engine.exe

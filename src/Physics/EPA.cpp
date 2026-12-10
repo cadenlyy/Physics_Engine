@@ -14,7 +14,7 @@ ppd EPA(Object* Obj1, Object* Obj2, Object& simplex){
 	std::cout << "vertex" << vertex.first.first << ' ' << vertex.first.second << '\n';
 	//tolerance
 	double T = 0.0001;
-	std::cout <<"distance" << Distance << ' ' << vec2d::Dot(normal, edge.first) << '\n';
+	std::cout <<"distance" << Distance << ' ' << vec2d::Dot(normal, edge.first) << '\n' << '\n';
 	if (abs(Distance-vec2d::Dot(normal, edge.first) < T)){
 		//calculate and return penertration vector
 		std::cout << 'f';
@@ -23,12 +23,13 @@ ppd EPA(Object* Obj1, Object* Obj2, Object& simplex){
 	}
 	//else return ppd();
 	//adding new vertex in correct position
-	auto index = std::find(simplex.VertexPos.s_get().begin(), simplex.VertexPos.s_get().end(), edge.first);
-	if (std::find(simplex.VertexPos.s_get().begin(), simplex.VertexPos.s_get().end(), edge.second) > index and (index != simplex.VertexPos.s_get().begin() and std::find(simplex.VertexPos.s_get().begin(), simplex.VertexPos.s_get().end(), edge.second) != simplex.VertexPos.s_get().end()) ){
-		index = std::find(simplex.VertexPos.s_get().begin(), simplex.VertexPos.s_get().end(), edge.second);
+	std::vector<ppd> temp = simplex.VertexPos.s_get();
+	auto index = std::find(temp.begin(), temp.end(), edge.first);
+	if (std::find(temp.begin(), temp.end(), edge.second) > index and (index != temp.begin() and std::find(temp.begin(), temp.end(), edge.second) != temp.end()) ){
+		index = std::find(temp.begin(), temp.end(), edge.second);
 	}
-	simplex.VertexPos.s_insert(index,vertex);
-	EPA(Obj1, Obj2, simplex); //recursion
+	simplex.VertexPos.s_insert(index-temp.begin(), vertex);
+	//EPA(Obj1, Obj2, simplex); //recursion
 }
 
 std::pair<ppd, ppd> ClosestEdge(Object* Obj){
@@ -38,7 +39,7 @@ std::pair<ppd, ppd> ClosestEdge(Object* Obj){
 	double minDistance = vec2d::Dot(normal, VertexPos1);
 	std::pair < ppd, ppd> output = { VertexPos1,VertexPos2 };
 	for (int i = 0; i < Obj->VertexPos.s_size()-1; i++) {
-		std::cout << i;
+		//std::cout << i;
 		//finding first 2 vertext
 		VertexPos1 = Obj->VertexPos.s_get()[i];
 		VertexPos2 = Obj->VertexPos.s_get()[i+1];
