@@ -1,8 +1,18 @@
 #include "EPA.h"
 
-vec2d EPA(Object* simplex){
-	ClosestEdge(simplex);
-	return vec2d();
+ppd EPA(Object* Obj1, Object* Obj2, Object* simplex){
+	std::pair<ppd,ppd> edge = ClosestEdge(simplex); //finding closest edge
+	ppd vertex = Minkowski_Difference(NormalToOrigin(edge.first, edge.second), Obj1, Obj2); //finding furtherst vertex from edge
+	if (vertex == edge.first or vertex == edge.second){
+		//calculate and return penertration vector
+		ppd normal = vec2d::Normalise(NormalToOrigin(edge.first, edge.second));
+		double Distance = vec2d::Dot(normal, vertex);
+		ppd penetrationVector = vec2d::CalculateVector(Distance, normal.second.second, 1);
+		return penetrationVector;
+	}
+	//adding new vertex
+	simplex->VertexPos.s_push_back(vertex);
+	EPA(Obj1, Obj2, simplex); //recursion
 }
 
 std::pair<ppd, ppd> ClosestEdge(Object* Obj){
