@@ -4,19 +4,19 @@
 
 ppd EPA(Object* Obj1, Object* Obj2, Object& simplex){
 	std::pair<ppd,ppd> edge = ClosestEdge(&simplex); //finding closest edge
-	std::cout << NormalToOrigin(edge.first, edge.second).first.first << '\n';
-	ppd normal = vec2d::Normalise(NormalToOrigin(edge.first, edge.second)); //finding normal to edge pointing away from origin
+	std::cout << NormalToOrigin(edge.first, edge.second).first.first << ' ' << NormalToOrigin(edge.first, edge.second).first.second << '\n';
+	ppd normal = vec2d::Normalise(NormalFromOrigin(edge.first, edge.second)); //finding normal to edge pointing away from origin
 	ppd vertex = Minkowski_Difference(normal, Obj1, Obj2); //finding furtherst vertex from edge
 	//calucalte distance
 	double Distance = vec2d::Dot(normal, vertex);
-	std::cout << normal.first.first << ' ' << normal.first.second << '\n';
-	std::cout << vertex.first.first << ' ' << vertex.first.second << '\n';
+	std::cout << "normal" << normal.first.first << ' ' << normal.first.second << '\n';
+	std::cout << "vertex" << vertex.first.first << ' ' << vertex.first.second << '\n';
 	//tolerance
-	double T = 0.1;
-	std::cout << Distance << vec2d::Dot(normal, edge.first);
+	double T = 0.0001;
+	std::cout <<"distance" << Distance << ' ' << vec2d::Dot(normal, edge.first) << '\n';
 	if (abs(Distance-vec2d::Dot(normal, edge.first) < T)){
 		//calculate and return penertration vector
-		std::cout << 'f';
+		//std::cout << 'f';
 		ppd penetrationVector = vec2d::CalculateVector(Distance, normal.second.second, 1);
 		return penetrationVector;
 	}

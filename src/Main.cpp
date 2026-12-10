@@ -88,7 +88,7 @@ int main() {
 	
 	//Position, Velo, Acceleration, Colour1, Colour2, Colour3, Colour4, Mass, Radius, Sides
 	Ball Ball1(vec2d::CalculateVector(0, 0, 0), vec2d::CalculateVector(15, 7.5, 0), { {0,0},{0,0} }, 0.2f, 0.3f, 0.8f, 0.1f, 100, 0.7, 100);
-	Ball Ball2(vec2d::CalculateVector(1, 0, 0), vec2d::CalculateVector(15, 7.5, 0), { {0,0},{0,0} }, 0.2f, 0.3f, 0.8f, 0.1f, 100, 0.7, 100);
+	Ball Ball2(vec2d::CalculateVector(.5, 0, 0), vec2d::CalculateVector(15, 7.5, 0), { {0,0},{0,0} }, 0.2f, 0.3f, 0.8f, 0.1f, 100, 0.7, 100);
 	v.push_back(&Ball1);
 	v.push_back(&Ball2);
 	Object Simplex;
@@ -106,14 +106,16 @@ int main() {
 
 	Object obj2;
 	obj2.Position.Vec2dData = vec2d::CalculateVector(.5, 0, 0);
-	obj2.VertexPos.s_push_back(vec2d::CalculateVector(0, 0, 0));
-	obj2.VertexPos.s_push_back(vec2d::CalculateVector(0, 1, 0));
-	obj2.VertexPos.s_push_back(vec2d::CalculateVector(1, 1, 0));
+	obj2.VertexPos.s_push_back(vec2d::CalculateVector(.5, 0, 0));
+	obj2.VertexPos.s_push_back(vec2d::CalculateVector(0.5, 1, 0));
+	obj2.VertexPos.s_push_back(vec2d::CalculateVector(1.5, 1, 0));
 
 	if (GJK(&obj1, &obj2, &Simplex)) {
-		std::cout << "touching";
-		//for (auto i: Simplex.VertexPos.s_get()) std::cout << i.first.first << ' ' << i.first.second;
-		std::cout << EPA(&obj1, &obj2, Simplex).first.first;
+		std::cout << "touching" << '\n';
+		for (auto i: Simplex.VertexPos.s_get()) std::cout << i.first.first << ' ' << i.first.second << '\n';
+		std::cout << '\n';
+		ppd penertrationVec = EPA(&obj1, &obj2, Simplex);
+		std::cout << penertrationVec.first.first << ' ' << penertrationVec.first.second;
 	}
 	else std::cout << "not touching";
 	//constraint(multi1, 1, "a");

@@ -1,5 +1,5 @@
 #include<vector>
-//#include <iostream>
+#include <iostream>
 
 #include "Vec2d.h"
 #include "constants.h"
@@ -76,10 +76,6 @@ double vec2d::Dot(ppd x, ppd y){
 }
 
 ppd vec2d::Normalise(ppd x){
-    //std::cout << x.first.first << ' ' << x.first.second << '\n';
-    double magnitude = sqrt(pow(x.first.first, 2) + pow(x.first.second, 2));
-    //std::cout << magnitude;
-    ppd output = { {0,0}, { 0,0 } };
-    if (magnitude != 0) ppd output = { {x.first.first / magnitude,x.first.second / magnitude},{1,x.second.second} };
+    ppd output = vec2d::CalculateVector(1,x.second.second,1);
     return output;
 }
