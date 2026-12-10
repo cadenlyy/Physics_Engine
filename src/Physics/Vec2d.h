@@ -18,5 +18,5 @@ public:
     static double AngleAdd(double x, double y);
     static double Dot(ppd x, ppd y);
     static ppd Cross(ppd x, ppd y);
-    static ppd Normlaise(ppd x);
+    static ppd Normalise(ppd x);
 };

@@ -19,7 +19,7 @@ bool GJK(Object* Obj1, Object* Obj2, Object* Output){//outputs a simplex only if
 	Ang = NormalToOrigin(VertexPos1, VertexPos2);
 	VertexPos3 = Minkowski_Difference(Ang, Obj1, Obj2);
 	while (VertexPos1 != VertexPos2 && VertexPos1 != VertexPos3 && VertexPos2 != VertexPos3) {
-		if (!Pass_Origin(ClosesToOrigin(VertexPos1, VertexPos2), VertexPos3)) {
+		if (!Pass_Origin(ClosestToOrigin(VertexPos1, VertexPos2), VertexPos3)) {
 			return false;
 		}
 		if (Contain_Origin(VertexPos1, VertexPos2, VertexPos3)) {

@@ -73,7 +73,7 @@ double vec2d::Dot(ppd x, ppd y){
     return x.first.first*y.first.first+x.first.second*y.first.second;
 }
 
-ppd vec2d::Normlaise(ppd x){
+ppd vec2d::Normalise(ppd x){
     double magnitude = sqrt(pow(x.first.first, 2) + pow(x.first.second, 2));
     ppd output = { {x.first.first / magnitude,x.first.second / magnitude},{1,x.second.second} };
     return output;
