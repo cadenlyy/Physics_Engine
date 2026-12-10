@@ -1,4 +1,5 @@
 #include<vector>
+//#include <iostream>
 
 #include "Vec2d.h"
 #include "constants.h"
@@ -70,11 +71,15 @@ double vec2d::AngleAdd(double x, double y) {
 }
 
 double vec2d::Dot(ppd x, ppd y){
+    //std::cout << x.first.first << ' ' << y.first.first << ' ' << x.first.second << ' ' << y.first.second << '\n';
     return x.first.first*y.first.first+x.first.second*y.first.second;
 }
 
 ppd vec2d::Normalise(ppd x){
+    //std::cout << x.first.first << ' ' << x.first.second << '\n';
     double magnitude = sqrt(pow(x.first.first, 2) + pow(x.first.second, 2));
-    ppd output = { {x.first.first / magnitude,x.first.second / magnitude},{1,x.second.second} };
+    //std::cout << magnitude;
+    ppd output = { {0,0}, { 0,0 } };
+    if (magnitude != 0) ppd output = { {x.first.first / magnitude,x.first.second / magnitude},{1,x.second.second} };
     return output;
 }

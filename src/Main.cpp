@@ -16,6 +16,7 @@
 #include "s_vector.h"
 #include "Matrix2.h"
 #include "Objects/Multi.h"
+#include "Physics/EPA.h"
 
 template <class T>
 extern void Call_Engine(T& object, double ts, void(*f)(T&, double, std::string), std::string ODES) {
@@ -87,16 +88,32 @@ int main() {
 	
 	//Position, Velo, Acceleration, Colour1, Colour2, Colour3, Colour4, Mass, Radius, Sides
 	Ball Ball1(vec2d::CalculateVector(0, 0, 0), vec2d::CalculateVector(15, 7.5, 0), { {0,0},{0,0} }, 0.2f, 0.3f, 0.8f, 0.1f, 100, 0.7, 100);
-	Ball Ball2(vec2d::CalculateVector(1000, 0, 0), vec2d::CalculateVector(15, 7.5, 0), { {0,0},{0,0} }, 0.2f, 0.3f, 0.8f, 0.1f, 100, 0.7, 100);
+	Ball Ball2(vec2d::CalculateVector(1, 0, 0), vec2d::CalculateVector(15, 7.5, 0), { {0,0},{0,0} }, 0.2f, 0.3f, 0.8f, 0.1f, 100, 0.7, 100);
 	v.push_back(&Ball1);
 	v.push_back(&Ball2);
+	Object Simplex;
 	Multi multi1(v);
 	if (multi1.touching()) {
 		std::cout << "touching";
 	}
 	else std::cout << "not touching";
-	if (GJK(&Ball1, &Ball2)) {
+
+	Object obj1;
+	obj1.Position.Vec2dData = vec2d::CalculateVector(0, 0, 0);
+	obj1.VertexPos.s_push_back(vec2d::CalculateVector(0, 0, 0));
+	obj1.VertexPos.s_push_back(vec2d::CalculateVector(0, 1, 0));
+	obj1.VertexPos.s_push_back(vec2d::CalculateVector(1, 1, 0));
+
+	Object obj2;
+	obj2.Position.Vec2dData = vec2d::CalculateVector(.5, 0, 0);
+	obj2.VertexPos.s_push_back(vec2d::CalculateVector(0, 0, 0));
+	obj2.VertexPos.s_push_back(vec2d::CalculateVector(0, 1, 0));
+	obj2.VertexPos.s_push_back(vec2d::CalculateVector(1, 1, 0));
+
+	if (GJK(&obj1, &obj2, &Simplex)) {
 		std::cout << "touching";
+		//for (auto i: Simplex.VertexPos.s_get()) std::cout << i.first.first << ' ' << i.first.second;
+		std::cout << EPA(&obj1, &obj2, Simplex).first.first;
 	}
 	else std::cout << "not touching";
 	//constraint(multi1, 1, "a");

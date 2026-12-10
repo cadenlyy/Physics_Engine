@@ -1,18 +1,28 @@
 #include "EPA.h"
 
-ppd EPA(Object* Obj1, Object* Obj2, Object* simplex){
-	std::pair<ppd,ppd> edge = ClosestEdge(simplex); //finding closest edge
-	ppd vertex = Minkowski_Difference(NormalToOrigin(edge.first, edge.second), Obj1, Obj2); //finding furtherst vertex from edge
-	if (vertex == edge.first or vertex == edge.second){
+#include <iostream>
+
+ppd EPA(Object* Obj1, Object* Obj2, Object& simplex){
+	std::pair<ppd,ppd> edge = ClosestEdge(&simplex); //finding closest edge
+	std::cout << NormalToOrigin(edge.first, edge.second).first.first << '\n';
+	ppd normal = vec2d::Normalise(NormalToOrigin(edge.first, edge.second)); //finding normal to edge pointing away from origin
+	ppd vertex = Minkowski_Difference(normal, Obj1, Obj2); //finding furtherst vertex from edge
+	//calucalte distance
+	double Distance = vec2d::Dot(normal, vertex);
+	std::cout << normal.first.first << ' ' << normal.first.second << '\n';
+	std::cout << vertex.first.first << ' ' << vertex.first.second << '\n';
+	//tolerance
+	double T = 0.1;
+	std::cout << Distance << vec2d::Dot(normal, edge.first);
+	if (abs(Distance-vec2d::Dot(normal, edge.first) < T)){
 		//calculate and return penertration vector
-		ppd normal = vec2d::Normalise(NormalToOrigin(edge.first, edge.second));
-		double Distance = vec2d::Dot(normal, vertex);
+		std::cout << 'f';
 		ppd penetrationVector = vec2d::CalculateVector(Distance, normal.second.second, 1);
 		return penetrationVector;
 	}
 	//adding new vertex
-	simplex->VertexPos.s_push_back(vertex);
-	EPA(Obj1, Obj2, simplex); //recursion
+	simplex.VertexPos.s_push_back(vertex);
+	//EPA(Obj1, Obj2, simplex); //recursion
 }
 
 std::pair<ppd, ppd> ClosestEdge(Object* Obj){
@@ -21,7 +31,7 @@ std::pair<ppd, ppd> ClosestEdge(Object* Obj){
 	ppd normal = vec2d::Normalise(NormalToOrigin(VertexPos1, VertexPos2));
 	double minDistance = vec2d::Dot(normal, VertexPos1);
 	std::pair < ppd, ppd> output = { VertexPos1,VertexPos2 };
-	for (int i = 1; i < Obj->NoVertexPos; i++) {
+	for (int i = 1; i < Obj->NoVertexPos-1; i++) {
 		//finding first 2 vertext
 		VertexPos1 = Obj->VertexPos.s_get()[i];
 		VertexPos2 = Obj->VertexPos.s_get()[i+1];
