@@ -29,25 +29,27 @@ ppd EPA(Object* Obj1, Object* Obj2, Object& simplex){
 		index = std::find(temp.begin(), temp.end(), edge.second);
 	}
 	simplex.VertexPos.s_insert(index-temp.begin(), vertex);
-	//EPA(Obj1, Obj2, simplex); //recursion
+	EPA(Obj1, Obj2, simplex); //recursion
 }
 
 std::pair<ppd, ppd> ClosestEdge(Object* Obj){
 	ppd VertexPos1 = Obj->VertexPos.s_get()[Obj->VertexPos.s_size()-1];
 	ppd VertexPos2 = Obj->VertexPos.s_get()[0];
-	ppd normal = vec2d::Normalise(NormalToOrigin(VertexPos1, VertexPos2));
+	ppd normal = vec2d::Normalise(NormalFromOrigin(VertexPos1, VertexPos2));
 	double minDistance = vec2d::Dot(normal, VertexPos1);
 	std::pair < ppd, ppd> output = { VertexPos1,VertexPos2 };
+	//std::cout << minDistance << ' ';
 	for (int i = 0; i < Obj->VertexPos.s_size()-1; i++) {
 		//std::cout << i;
 		//finding first 2 vertext
 		VertexPos1 = Obj->VertexPos.s_get()[i];
 		VertexPos2 = Obj->VertexPos.s_get()[i+1];
-		ppd normal = vec2d::Normalise(NormalToOrigin(VertexPos1, VertexPos2));
+		ppd normal = vec2d::Normalise(NormalFromOrigin(VertexPos1, VertexPos2));
 		if (vec2d::Dot(normal, VertexPos1) < minDistance) {
 			minDistance = vec2d::Dot(normal, VertexPos1);
 			output = { VertexPos1,VertexPos2 };
 		}
+		//std::cout << minDistance << ' ';
 	}
 	return output;
 }

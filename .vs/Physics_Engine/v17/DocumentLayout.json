@@ -69,8 +69,7 @@
               "ViewState": "AgIAAGYAAAAAAAAAAAAawHQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-01-07T02:45:28.066Z",
-              "IsPinned": true,
-              "EditorCaption": ""
+              "IsPinned": true
             },
             {
               "$type": "Document",
@@ -82,8 +81,7 @@
               "RelativeToolTip": "src\\Physics\\Normal.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-10T19:19:45.559Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T19:19:45.559Z"
             },
             {
               "$type": "Document",
@@ -95,8 +93,7 @@
               "RelativeToolTip": "src\\Physics\\Support.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-10T19:18:35.9Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T19:18:35.9Z"
             },
             {
               "$type": "Document",
@@ -108,8 +105,7 @@
               "RelativeToolTip": "src\\Physics\\Minkowski_Difference.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-10T19:14:31.928Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T19:14:31.928Z"
             },
             {
               "$type": "Document",
@@ -121,8 +117,7 @@
               "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\include\\xutility",
               "ViewState": "AgIAABsYAAAAAAAAAAAawCkYAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-12-10T18:55:44.158Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T18:55:44.158Z"
             },
             {
               "$type": "Document",
@@ -134,8 +129,7 @@
               "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\include\\vector",
               "ViewState": "AgIAAOoDAAAAAAAAAAAawPgDAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-12-10T18:55:28.852Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T18:55:28.852Z"
             },
             {
               "$type": "Document",
@@ -147,8 +141,7 @@
               "RelativeToolTip": "src\\Objects\\Object.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-12-10T18:40:07.896Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T18:40:07.896Z"
             },
             {
               "$type": "Document",
@@ -160,8 +153,7 @@
               "RelativeToolTip": "src\\Objects\\Object.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-10T18:40:03.349Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T18:40:03.349Z"
             },
             {
               "$type": "Document",
@@ -173,8 +165,7 @@
               "RelativeToolTip": "src\\s_vector.h",
               "ViewState": "AgIAACQAAAAAAAAAAAAAADAAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-12-10T18:30:35.713Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T18:30:35.713Z"
             },
             {
               "$type": "Document",
@@ -186,8 +177,7 @@
               "RelativeToolTip": "src\\Physics\\EPA.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-12-07T15:51:12.145Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-07T15:51:12.145Z"
             },
             {
               "$type": "Document",
@@ -197,7 +187,7 @@
               "RelativeDocumentMoniker": "src\\Physics\\EPA.cpp",
               "ToolTip": "C:\\Users\\caden\\OneDrive\\Documents\\code\\Real\\Physics_Engine\\src\\Physics\\EPA.cpp",
               "RelativeToolTip": "src\\Physics\\EPA.cpp",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-10T12:38:27.919Z",
               "EditorCaption": ""
@@ -212,8 +202,7 @@
               "RelativeToolTip": "src\\Physics\\GJK.cpp",
               "ViewState": "AgIAAAYAAAAAAAAAAAD4vwgAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-10T12:37:33.862Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T12:37:33.862Z"
             }
           ]
         }
