@@ -3,8 +3,8 @@
 #include <iostream>
 #include<algorithm>
 
-ppd EPA(Object* Obj1, Object* Obj2, Object& simplex){
-	std::pair<ppd,ppd> edge = ClosestEdge(&simplex); //finding closest edge
+ppd EPA(Object* Obj1, Object* Obj2, Object& poly){
+	std::pair<ppd,ppd> edge = ClosestEdge(&poly); //finding closest edge
 	std::cout << "edge" << edge.first.first.first << ' ' << edge.first.first.second << ' ' << edge.second.first.first << ' ' << edge.second.first.second << '\n';
 	ppd normal = vec2d::Normalise(NormalFromOrigin(edge.first, edge.second)); //finding normal to edge pointing away from origin
 	ppd vertex = Minkowski_Difference(normal, Obj1, Obj2); //finding furtherst vertex from edge
@@ -23,13 +23,14 @@ ppd EPA(Object* Obj1, Object* Obj2, Object& simplex){
 	}
 	//else return ppd();
 	//adding new vertex in correct position
-	std::vector<ppd> temp = simplex.VertexPos.s_get();
+	std::vector<ppd> temp = poly.VertexPos.s_get();
 	auto index = std::find(temp.begin(), temp.end(), edge.first);
 	if (std::find(temp.begin(), temp.end(), edge.second) > index and (index != temp.begin() and std::find(temp.begin(), temp.end(), edge.second) != temp.end()) ){
 		index = std::find(temp.begin(), temp.end(), edge.second);
 	}
-	simplex.VertexPos.s_insert(index-temp.begin(), vertex);
-	//EPA(Obj1, Obj2, simplex); //recursion
+	poly.VertexPos.s_insert(index-temp.begin(), vertex);
+
+	EPA(Obj1, Obj2, poly); //recursion
 }
 
 std::pair<ppd, ppd> ClosestEdge(Object* Obj){
