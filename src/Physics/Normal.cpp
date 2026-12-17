@@ -1,5 +1,6 @@
 #include "Normal.h"
 #include "constants.h"
+#include <iostream>
 
 ppd Normal(ppd VertexPos1, ppd VertexPos2) {
 	// VertexPos1 is the older Vertex(Pos 2 is A & Pos 1 is B)
@@ -20,7 +21,10 @@ ppd NormalToOrigin(ppd VertexPos1, ppd VertexPos2) {
 }
 
 ppd NormalFromOrigin(ppd VertexPos1, ppd VertexPos2){
-	ppd v = vec2d::CalculateVector(vec2d::Sub(VertexPos1, VertexPos2).first.first, -vec2d::Sub(VertexPos1, VertexPos2).first.second, 0);
-	if (vec2d::Dot(v, VertexPos1) > 0) return v;
+	ppd v = vec2d::CalculateVector(-vec2d::Sub(VertexPos1, VertexPos2).first.second, vec2d::Sub(VertexPos1, VertexPos2).first.first, 0);
+	if (vec2d::Dot(v, VertexPos1) > 0) {
+		std::cout << v.first.first << ' ' << v.first.second << ' ' << v.second.first << ' ' << v.second.second;
+		return v;
+	}
 	return vec2d::CalculateVector(-v.first.first, -v.first.second, 0);
 }

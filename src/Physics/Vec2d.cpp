@@ -22,16 +22,16 @@ ppd vec2d::CalculateVector(double x, double y, bool c){
             return { {x,y},{sqrt(pow(abs(x),2) + pow(abs(y),2)),PI * 3 / 2} };
         }
         if (x > 0 and y > 0) {
-            return { {x,y},{sqrt(pow(abs(x),2) + pow(abs(y),2)),atan(x / y)} };
+            return { {x,y},{sqrt(pow(abs(x),2) + pow(abs(y),2)),atan(y / x)} };
         }
         if (x > 0 and y < 0) {
-            return { {x,y},{sqrt(pow(abs(x),2) + pow(abs(y),2)),PI / 2 - atan(x / y)} };
+            return { {x,y},{sqrt(pow(abs(x),2) + pow(abs(y),2)),PI / 2 - atan(y / x)} };
         }
         if (x < 0 and y < 0) {
-            return { {x,y},{sqrt(pow(abs(x),2) + pow(abs(y),2)),PI + atan(x / y)} };
+            return { {x,y},{sqrt(pow(abs(x),2) + pow(abs(y),2)),PI + atan(y / x)} };
         }
         if (x < 0 and y > 0) {
-            return { {x,y},{sqrt(pow(abs(x),2) + pow(abs(y),2)),PI/2*3 - atan(x / y)} };
+            return { {x,y},{sqrt(pow(abs(x),2) + pow(abs(y),2)),PI/2*3 - atan(y / x)} };
         }
     }
     //defining using polar coords

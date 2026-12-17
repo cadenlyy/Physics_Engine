@@ -29,7 +29,7 @@ ppd EPA(Object* Obj1, Object* Obj2, Object& simplex){
 		index = std::find(temp.begin(), temp.end(), edge.second);
 	}
 	simplex.VertexPos.s_insert(index-temp.begin(), vertex);
-	EPA(Obj1, Obj2, simplex); //recursion
+	//EPA(Obj1, Obj2, simplex); //recursion
 }
 
 std::pair<ppd, ppd> ClosestEdge(Object* Obj){
