@@ -15,7 +15,7 @@ ppd EPA(Object* Obj1, Object* Obj2, Object& poly){
 	//tolerance
 	double T = 0.0001;
 	std::cout << "distance" << Distance << ' ' << vec2d::Dot(normal, edge.first) << '\n' << '\n';
-	if (abs(Distance - vec2d::Dot(normal, edge.first) < T)) {
+	if (vertex == edge.first or vertex == edge.second) {
 		//calculate and return penertration vector
 		std::cout << 'f';
 		ppd penetrationVector = vec2d::CalculateVector(Distance, normal.second.second, 1);
