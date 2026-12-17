@@ -112,10 +112,8 @@ int main() {
 
 	if (GJK(&obj1, &obj2, &Simplex)) {
 		std::cout << "touching" << '\n';
-		for (auto i: Simplex.VertexPos.s_get()) std::cout << i.first.first << ' ' << i.first.second << '\n';
-		std::cout << '\n';
 		ppd penertrationVec = EPA(&obj1, &obj2, Simplex);
-		std::cout << penertrationVec.first.first << ' ' << penertrationVec.first.second;
+		std::cout << penertrationVec.first.first << ' ' << penertrationVec.first.second << ' ' << penertrationVec.second.first;
 	}
 	else std::cout << "not touching";
 	//constraint(multi1, 1, "a");
