@@ -4,7 +4,7 @@
 #include<algorithm>
 
 ppd EPA(Object* Obj1, Object* Obj2, Object& poly){
-	std::pair<ppd,ppd> edge = ClosestEdge(&poly); //finding closest edge
+	std::pair<ppd, ppd> edge = ClosestEdge(&poly); //finding closest edge
 	std::cout << "edge" << edge.first.first.first << ' ' << edge.first.first.second << ' ' << edge.second.first.first << ' ' << edge.second.first.second << '\n';
 	ppd normal = vec2d::Normalise(NormalFromOrigin(edge.first, edge.second)); //finding normal to edge pointing away from origin
 	ppd vertex = Minkowski_Difference(normal, Obj1, Obj2); //finding furtherst vertex from edge
@@ -14,8 +14,8 @@ ppd EPA(Object* Obj1, Object* Obj2, Object& poly){
 	std::cout << "vertex" << vertex.first.first << ' ' << vertex.first.second << '\n';
 	//tolerance
 	double T = 0.0001;
-	std::cout <<"distance" << Distance << ' ' << vec2d::Dot(normal, edge.first) << '\n' << '\n';
-	if (abs(Distance-vec2d::Dot(normal, edge.first) < T)){
+	std::cout << "distance" << Distance << ' ' << vec2d::Dot(normal, edge.first) << '\n' << '\n';
+	if (abs(Distance - vec2d::Dot(normal, edge.first) < T)) {
 		//calculate and return penertration vector
 		std::cout << 'f';
 		ppd penetrationVector = vec2d::CalculateVector(Distance, normal.second.second, 1);
@@ -25,12 +25,18 @@ ppd EPA(Object* Obj1, Object* Obj2, Object& poly){
 	//adding new vertex in correct position
 	std::vector<ppd> temp = poly.VertexPos.s_get();
 	auto index = std::find(temp.begin(), temp.end(), edge.first);
-	if (std::find(temp.begin(), temp.end(), edge.second) > index and (index != temp.begin() and std::find(temp.begin(), temp.end(), edge.second) != temp.end()) ){
+	std::cout << (index != temp.begin() or std::find(temp.begin(), temp.end(), edge.second) != temp.end());
+	if (std::find(temp.begin(), temp.end(), edge.second) > index and (index != temp.begin() or std::find(temp.begin(), temp.end(), edge.second) != temp.end())) {
 		index = std::find(temp.begin(), temp.end(), edge.second);
 	}
-	poly.VertexPos.s_insert(index-temp.begin(), vertex);
-
+	poly.VertexPos.s_insert(index - temp.begin(), vertex);
+	std::cout << "poly" << '\n';
+	for (auto i : poly.VertexPos.s_get()) {
+		std::cout << i.first.first << ' ' << i.first.second << '\n';
+	}
+	std::cout << '\n';
 	EPA(Obj1, Obj2, poly); //recursion
+
 }
 
 std::pair<ppd, ppd> ClosestEdge(Object* Obj){
